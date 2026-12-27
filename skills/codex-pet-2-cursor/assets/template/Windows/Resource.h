@@ -1,0 +1,11 @@
+#define ID_ICON 101
+#define ID_PIXEL 102
+#define ID_REAL 103
+#define ID_ROOFTOP 104
+#define ID_MEOW 105
+#define ID_REACH_PIXEL 106
+#define ID_REACH_REAL 107
+#define ID_ACTIONS_PIXEL 108
+#define ID_ACTIONS_REAL 109
+#define ID_LICENSE 110
+#define ID_NOTICES 111

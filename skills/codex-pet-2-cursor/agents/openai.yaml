@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Pet to Cursor"
+  short_description: "Turn a Codex Pet into a macOS or Windows cursor companion"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon-large.png"
+  brand_color: "#6557C7"
+  default_prompt: "Use $codex-pet-2-cursor to build the bundled Elsa pair in a new folder, then check paw contact and render a 60 fps preview."

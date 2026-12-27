@@ -1,0 +1,38 @@
+#include <winres.h>
+#include "Resource.h"
+
+1 RT_MANIFEST "Elsa.manifest"
+ID_ICON ICON "Elsa.ico"
+ID_PIXEL RCDATA "elsa.png"
+ID_REAL RCDATA "elsa-realistic.png"
+ID_REACH_PIXEL RCDATA "ReachPixel.png"
+ID_REACH_REAL RCDATA "ReachReal.png"
+ID_ACTIONS_PIXEL RCDATA "ActionsPixel.png"
+ID_ACTIONS_REAL RCDATA "ActionsReal.png"
+ID_ROOFTOP RCDATA "Rooftop.png"
+ID_MEOW WAVE "Meow.wav"
+ID_LICENSE RCDATA "LICENSE"
+ID_NOTICES RCDATA "ThirdPartyNotices.txt"
+
+1 VERSIONINFO
+ FILEVERSION 1,2,1,0
+ PRODUCTVERSION 1,2,1,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Elsa Cursor"
+      VALUE "FileVersion", "1.2.1"
+      VALUE "InternalName", "ElsaCursor"
+      VALUE "ProductName", "Elsa Cursor"
+      VALUE "ProductVersion", "1.2.1"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END
